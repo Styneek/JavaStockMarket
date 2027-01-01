@@ -29,3 +29,7 @@ mvn test
 ```
 
 The project has no user interface; the unit tests show how it is used.
+
+All 37 tests pass in the current version:
+
+<img src="docs/tests.png" alt="JUnit results: 37 tests passed" width="480">
